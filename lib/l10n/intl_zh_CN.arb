@@ -1,0 +1,21 @@
+{
+  "s_app_name": "Pump News",
+  "s_profile_title": "我的",
+  "s_language_settings": "语言设置",
+  "s_select_language": "选择语言",
+  "s_language_english": "English",
+  "s_language_chinese_simplified": "简体中文",
+  "s_language_chinese_traditional": "繁體中文",
+  "s_current_language": "当前语言",
+  "s_home": "首页",
+  "s_discover": "发现",
+  "s_message": "消息",
+  "s_mine": "我的",
+  "s_home_content": "首页内容",
+  "s_discover_content": "发现内容",
+  "s_message_content": "消息内容",
+  "s_profile_content": "个人中心",
+  "s_username": "用户名",
+  "s_welcome_message": "欢迎使用",
+  "s_loading": "正在加载..."
+}
